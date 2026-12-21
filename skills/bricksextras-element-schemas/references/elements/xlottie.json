@@ -280,6 +280,36 @@
             },
             "controlType": "checkbox"
         },
+        "screenReaderSep": {
+            "label": "Accessibility",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "separator"
+        },
+        "textAlternative": {
+            "label": "Screen reader label",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "reducedMotion": {
+            "label": "Animate if reduced motion enabled",
+            "placeholder": "Disable",
+            "options": {
+                "enable": "Enable",
+                "disable": "Disable"
+            },
+            "valueSchema": {
+                "type": "string",
+                "enum": [
+                    "enable",
+                    "disable"
+                ]
+            },
+            "controlType": "select"
+        },
         "perfSep": {
             "label": "Performance",
             "valueSchema": {
@@ -289,7 +319,7 @@
         },
         "lottieVersion": {
             "label": "Lottie version",
-            "description": "Lottie light is ~39% lighter version of Lottie that doesn't support expressions or effects. Use light unless your chosen animation needs those supported",
+            "description": "Lottie light is ~39% lighter version of Lottie that doesn't support effects. Use light unless your chosen animation needs those supported",
             "default": "light",
             "placeholder": "Light",
             "options": {

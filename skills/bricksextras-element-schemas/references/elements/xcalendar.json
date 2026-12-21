@@ -1043,11 +1043,11 @@
         },
         "eventDisplay": {
             "label": "Event default display style",
-            "placeholder": "List Item",
+            "placeholder": "List item",
             "options": {
                 "auto": "auto",
                 "block": "block",
-                "list-item": "List Item"
+                "list-item": "List item"
             },
             "valueSchema": {
                 "type": "string",
@@ -1781,6 +1781,22 @@
                 "enum": [
                     "numeric",
                     "2-digit"
+                ]
+            },
+            "controlType": "select"
+        },
+        "listDayAlt": {
+            "label": "List: Secondary label",
+            "placeholder": "Default",
+            "options": {
+                "show": "Show",
+                "hide": "Hide"
+            },
+            "valueSchema": {
+                "type": "string",
+                "enum": [
+                    "show",
+                    "hide"
                 ]
             },
             "controlType": "select"
@@ -2607,7 +2623,7 @@
             "controlType": "color"
         },
         "fcButtonForeground": {
-            "label": "Text Color",
+            "label": "Text color",
             "css": [
                 {
                     "property": "--fc-classic-button-foreground",
@@ -3355,7 +3371,7 @@
             "tab": "content"
         },
         "behaviour": {
-            "title": "Behaviour",
+            "title": "Behavior",
             "tab": "content"
         },
         "labels": {

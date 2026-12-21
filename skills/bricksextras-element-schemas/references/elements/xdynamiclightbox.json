@@ -31,7 +31,7 @@
                 "inline": "Add elements",
                 "iframe": "iFrame",
                 "gallery": "Gallery",
-                "manual": "Custom  (Links)"
+                "manual": "Custom (Links)"
             },
             "valueSchema": {
                 "type": "string",
@@ -626,6 +626,14 @@
                 ]
             },
             "controlType": "select"
+        },
+        "dialogAriaLabel": {
+            "label": "Lightbox aria-label",
+            "placeholder": "Lightbox",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
         },
         "configSep": {
             "description": "To add a custom close button inside the lightbox content, add the attribute name \"data-x-lightbox-close\" to your chosen element.",
@@ -2468,7 +2476,7 @@
             "controlType": "number"
         },
         "reduce_motion": {
-            "label": "If 'Reduce motion' enabled",
+            "label": "If reduce motion enabled",
             "placeholder": "Animation",
             "options": {
                 "fade": "Fade",

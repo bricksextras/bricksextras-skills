@@ -610,7 +610,7 @@
             "controlType": "color"
         },
         "markerColorActive": {
-            "label": "Color (active)",
+            "label": "Color (Active)",
             "css": [
                 {
                     "property": "--x-timeline-marker-color-active",

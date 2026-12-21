@@ -175,14 +175,14 @@
             "controlType": "select"
         },
         "enableTooltips": {
-            "label": "Enable tooltips",
+            "label": "Enable",
             "valueSchema": {
                 "type": "boolean"
             },
             "controlType": "checkbox"
         },
         "tooltipText": {
-            "label": "Tooltip text",
+            "label": "Text",
             "required": [
                 [
                     "enableTooltips",
@@ -206,7 +206,7 @@
             "controlType": "text"
         },
         "tooltipPosition": {
-            "label": "Tooltip position",
+            "label": "Position",
             "required": [
                 "enableTooltips",
                 "=",
@@ -231,7 +231,7 @@
             "controlType": "select"
         },
         "iconStyle": {
-            "label": "Icon type",
+            "label": "Type",
             "required": [
                 "type",
                 "=",
@@ -685,7 +685,7 @@
             "controlType": "color"
         },
         "switchThumbAnimation": {
-            "label": "Icon animation",
+            "label": "Animation",
             "required": [
                 [
                     "type",
@@ -846,7 +846,7 @@
             "controlType": "icon"
         },
         "singleButtonAnimation": {
-            "label": "Icon animation",
+            "label": "Animation",
             "required": [
                 [
                     "type",
@@ -993,7 +993,7 @@
             "controlType": "text"
         },
         "dropdownTriggerSep": {
-            "label": "Toggle button",
+            "label": "Button",
             "valueSchema": {
                 "type": "string"
             },
@@ -1534,7 +1534,7 @@
             "controlType": "number"
         },
         "dropdownContainerSeparator": {
-            "label": "Dropdown container",
+            "label": "Container",
             "required": [
                 "type",
                 "=",

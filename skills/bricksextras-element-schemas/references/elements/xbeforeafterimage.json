@@ -754,7 +754,7 @@
             "controlType": "border"
         },
         "controlBorderFocus": {
-            "label": "Border (focus)",
+            "label": "Border (Focus)",
             "css": [
                 {
                     "property": "border",
@@ -1787,11 +1787,11 @@
             "tab": "content"
         },
         "imageStyles": {
-            "title": "CSS filters",
+            "title": "CSS Filters",
             "tab": "content"
         },
         "userInteraction": {
-            "title": "User Interaction",
+            "title": "Interaction",
             "tab": "content"
         }
     },

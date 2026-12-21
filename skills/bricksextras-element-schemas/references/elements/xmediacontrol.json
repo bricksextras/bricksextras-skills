@@ -657,7 +657,7 @@
             "controlType": "text"
         },
         "captionsOffHint": {
-            "label": "Captions \"Off\" Option",
+            "label": "Captions off option",
             "required": [
                 "controlType",
                 "=",
@@ -6653,7 +6653,7 @@
             "controlType": "separator"
         },
         "chapterProgressColor": {
-            "label": "Color (Progress bar)",
+            "label": "Color (Progress Bar)",
             "required": [
                 "controlType",
                 "=",
@@ -6723,7 +6723,7 @@
             "controlType": "color"
         },
         "chapterProgressHeight": {
-            "label": "Height (Progress bar)",
+            "label": "Height (Progress Bar)",
             "required": [
                 "controlType",
                 "=",

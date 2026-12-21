@@ -29,12 +29,12 @@
             "label": "Position",
             "default": "bottom-right",
             "options": {
-                "top-left": "Top Left",
-                "top-center": "Top Center",
-                "top-right": "Top Right",
-                "bottom-left": "Bottom Left",
-                "bottom-center": "Bottom Center",
-                "bottom-right": "Bottom Right"
+                "top-left": "Top left",
+                "top-center": "Top center",
+                "top-right": "Top right",
+                "bottom-left": "Bottom left",
+                "bottom-center": "Bottom center",
+                "bottom-right": "Bottom right"
             },
             "valueSchema": {
                 "type": "string",

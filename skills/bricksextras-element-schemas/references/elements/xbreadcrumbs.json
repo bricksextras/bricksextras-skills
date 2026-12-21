@@ -154,7 +154,7 @@
             "controlType": "typography"
         },
         "displayMode": {
-            "label": "Display mode",
+            "label": "Display",
             "required": [
                 "source",
                 "=",
@@ -614,7 +614,7 @@
             "controlType": "border"
         },
         "prefixBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "css": [
                 {
                     "property": "box-shadow",
@@ -1164,7 +1164,7 @@
             "controlType": "border"
         },
         "homeIconBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "required": [
                 [
                     "maybeHome",
@@ -1344,7 +1344,7 @@
             "controlType": "text"
         },
         "error404Prefix": {
-            "label": "404 Error Page",
+            "label": "Error page",
             "placeholder": "404 Error: Page not found",
             "valueSchema": {
                 "type": "string"
@@ -1513,7 +1513,7 @@
             "placeholder": "Microdata",
             "options": {
                 "microdata": "Microdata",
-                "json-ld": "JSON-LD "
+                "json-ld": "JSON-LD"
             },
             "valueSchema": {
                 "type": "string",
@@ -1741,16 +1741,8 @@
                 "postType": {
                     "label": "Post type",
                     "placeholder": "Select custom post type",
-                    "options": {
-                        "event": "Events",
-                        "videos": "Videos"
-                    },
                     "valueSchema": {
-                        "type": "string",
-                        "enum": [
-                            "event",
-                            "videos"
-                        ]
+                        "type": "string"
                     },
                     "controlType": "select"
                 },
@@ -1787,7 +1779,7 @@
             "controlType": "text"
         },
         "slimerrorLabel": {
-            "label": "404 Error Page",
+            "label": "Error page",
             "placeholder": "Page not found",
             "valueSchema": {
                 "type": "string"
@@ -1827,7 +1819,7 @@
             "controlType": "text"
         },
         "separatorType": {
-            "label": "Separator type",
+            "label": "Type",
             "placeholder": "Text",
             "options": {
                 "text": "Text",
@@ -2324,7 +2316,7 @@
             "controlType": "border"
         },
         "linkBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "css": [
                 {
                     "property": "box-shadow",
@@ -2757,7 +2749,7 @@
             "controlType": "border"
         },
         "currentBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "css": [
                 {
                     "property": "box-shadow",

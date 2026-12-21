@@ -263,6 +263,7 @@
             "controlType": "number"
         },
         "buttonTextSep": {
+            "label": "Button text",
             "valueSchema": {
                 "type": "string"
             },
@@ -420,6 +421,14 @@
             },
             "controlType": "link"
         },
+        "screenReaderSep": {
+            "label": "Screen reader labels",
+            "description": "Read by screen readers. Labels with a state in brackets are announced after the button is used.",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "separator"
+        },
         "ariaLabel": {
             "label": "aria-label",
             "required": [
@@ -431,6 +440,32 @@
                     "count"
                 ]
             ],
+            "placeholder": "Add item to favorite",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "maxReachedAriaLabel": {
+            "label": "aria-label (Maximum reached)",
+            "description": "Only for buttons named by an aria-label, e.g. icon only. Text buttons show the \"Maximum reached\" text instead.",
+            "required": [
+                [
+                    "buttonType",
+                    "!=",
+                    [
+                        "remove",
+                        "clear",
+                        "count"
+                    ]
+                ],
+                [
+                    "listMaximum",
+                    "!=",
+                    ""
+                ]
+            ],
+            "placeholder": "Maximum reached",
             "valueSchema": {
                 "type": "string"
             },
@@ -451,6 +486,19 @@
             },
             "controlType": "text"
         },
+        "removedAriaLabel": {
+            "label": "aria-label (Removed)",
+            "required": [
+                "buttonType",
+                "=",
+                "remove"
+            ],
+            "placeholder": "Removed",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
         "clearariaLabel": {
             "label": "aria-label",
             "required": [
@@ -461,6 +509,19 @@
                 ]
             ],
             "placeholder": "Clear all",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "clearedAriaLabel": {
+            "label": "aria-label (Cleared)",
+            "required": [
+                "buttonType",
+                "=",
+                "clear"
+            ],
+            "placeholder": "Cleared",
             "valueSchema": {
                 "type": "string"
             },
@@ -970,7 +1031,7 @@
             "controlType": "border"
         },
         "countBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "css": [
                 {
                     "property": "box-shadow",
@@ -1485,7 +1546,7 @@
             "controlType": "number"
         },
         "tooltipStyleSep": {
-            "label": "Styling",
+            "label": "Styles",
             "required": [
                 "maybeToolip",
                 "=",
@@ -1846,7 +1907,7 @@
             "controlType": "border"
         },
         "popoverBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "required": [
                 "maybeToolip",
                 "=",
@@ -1943,7 +2004,7 @@
             "controlType": "box-shadow"
         },
         "popoverCopiedSep": {
-            "label": "Styling (Added)",
+            "label": "Styles (Added)",
             "required": [
                 [
                     "maybeToolip",
@@ -2322,7 +2383,7 @@
             "controlType": "border"
         },
         "popoverCopiedBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "required": [
                 [
                     "maybeToolip",
@@ -2942,7 +3003,7 @@
             "controlType": "border"
         },
         "buttonBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "css": [
                 {
                     "property": "box-shadow",
@@ -3385,7 +3446,7 @@
             "controlType": "border"
         },
         "buttonCopiedBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "required": [
                 "buttonType",
                 "!=",
@@ -3486,7 +3547,7 @@
             "controlType": "box-shadow"
         },
         "buttonClearedSep": {
-            "label": "Button 'cleared' state",
+            "label": "Button cleared state",
             "required": [
                 "buttonType",
                 "=",
@@ -3829,7 +3890,7 @@
             "controlType": "border"
         },
         "buttonClearedBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "required": [
                 "buttonType",
                 "=",
@@ -4346,9 +4407,9 @@
             "x-favorite_busy",
             "x_favorite-clear-icon",
             "x_favorite-cleared-icon",
+            "x-favorite_count",
             "x-favorite_icon",
             "x-favorite_icons",
-            "x-favorite_count",
             "x-favorite_count-inner",
             "x-favorite_text",
             "x-favorite_text-inner",

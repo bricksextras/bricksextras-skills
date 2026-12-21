@@ -89,6 +89,7 @@ Since Step 2 symlinks the skill folders rather than copying them, nothing else n
 | **bricksextras-headerextras** | The sticky/overlay header controls injected into page and header-template settings, plus the data attributes that actually drive the behavior. |
 | **bricksextras-interactions** | Wiring a Bricks Interaction to a BricksExtras-specific trigger or action — toasts, alerts, modals, offcanvas, slider events — instead of an element's own built-in trigger. |
 | **bricksextras-interactive-controls** | Parallax, floating, tilt, and tooltip style-tab controls that BricksExtras adds to ~40 native Bricks elements. |
+| **bricksextras-preloader** | The Preloader template type (1.8+): building the loading screen, its template settings, the conditions that decide where it shows, and the progress CSS variable. |
 | **bricksextras-query-loop-extras** | The `queryLoopExtras` query type — adjacent posts, related posts, image galleries, nav menu loops, favorites lists. |
 | **bricksextras-xaddtocalendar** | Add-to-calendar button/dropdown for Google, Outlook, Yahoo, and `.ics` downloads. |
 | **bricksextras-xbacktotop** | Scroll-to-top button with progress-circle option. |

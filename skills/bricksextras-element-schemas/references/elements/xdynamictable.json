@@ -13,9 +13,9 @@
     "settings": {
         "maybeDynamic": {
             "label": "Populate table rows",
-            "placeholder": "Dynamic Data (Populate rows with a query loop)",
+            "placeholder": "Dynamic data (Populate rows with a query loop)",
             "options": {
-                "dynamic": "Dynamic Data (Populate rows with a query loop)",
+                "dynamic": "Dynamic data (Populate rows with a query loop)",
                 "static": "Static (Add rows & cells manually)"
             },
             "valueSchema": {
@@ -560,6 +560,38 @@
                 "type": "string"
             },
             "controlType": "text"
+        },
+        "sort_asc_text": {
+            "label": "Sort button (ascending)",
+            "required": [
+                "maybe_sortable",
+                "=",
+                "true"
+            ],
+            "placeholder": "Sort column ascending",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "sort_desc_text": {
+            "label": "Sort button (descending)",
+            "required": [
+                "maybe_sortable",
+                "=",
+                "true"
+            ],
+            "placeholder": "Sort column descending",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "resizable_sep": {
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "separator"
         },
         "resizable": {
             "label": "Resizable columns",
@@ -2036,6 +2068,19 @@
                 "false"
             ],
             "placeholder": "Next",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "page_text": {
+            "label": "Page",
+            "required": [
+                "maybe_pagination",
+                "!=",
+                "false"
+            ],
+            "placeholder": "Page",
             "valueSchema": {
                 "type": "string"
             },

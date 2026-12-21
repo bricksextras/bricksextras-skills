@@ -4616,7 +4616,7 @@
             "controlType": "number"
         },
         "trackFillBackground": {
-            "label": "Color (Progresss)",
+            "label": "Color (Progress)",
             "css": [
                 {
                     "property": "--media-slider-track-fill-bg",
@@ -8204,7 +8204,7 @@
             "controlType": "typography"
         },
         "chapterProgressColor": {
-            "label": "Color (Progress bar)",
+            "label": "Color (Progress Bar)",
             "css": [
                 {
                     "property": "--media-chapters-progress-bg",
@@ -8267,7 +8267,7 @@
             "controlType": "color"
         },
         "chapterProgressHeight": {
-            "label": "Height (Progress bar)",
+            "label": "Height (Progress Bar)",
             "css": [
                 {
                     "property": "--media-chapters-progress-height",

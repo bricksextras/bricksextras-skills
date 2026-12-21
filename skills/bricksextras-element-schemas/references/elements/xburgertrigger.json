@@ -14,7 +14,7 @@
         "burger_animation": {
             "label": "Animation",
             "default": "x-hamburger--slider",
-            "placeholder": "Slider",
+            "placeholder": "slider",
             "options": {
                 "x-hamburger--3dx": "3dx",
                 "x-hamburger--3dy": "3dy",

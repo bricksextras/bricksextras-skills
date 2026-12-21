@@ -170,6 +170,17 @@ When using `clickSelector`, `hoverSelector`, or `scrollSelector` triggers, you m
 
 **Use `light` unless the animation requires expressions or effects.** Most animations from LottieFiles work fine with the light version.
 
+**Since 1.8, expressions and embedded stylesheets are off by default, even with `full`.** An animation that uses expressions won't evaluate them just because `lottieVersion` is `full`. They're turned on in PHP with the `bricksextras/lottie/allow` filter, which receives `['expressions' => false, 'stylesheets' => false]` plus the element ID, the animation URL and the element. Expressions only apply with the `full` version; stylesheets apply with either. There's no element setting for this.
+
+---
+
+## Accessibility (1.8+)
+
+- **`textAlternative`** ("Screen reader label", text): a description of the animation for screen readers. Set it when the animation carries meaning; leave it empty for purely decorative animations.
+- **`reducedMotion`** ("Animate if reduced motion enabled", `enable`/`disable`, default `disable`): by default, visitors with `prefers-reduced-motion: reduce` see a still frame instead of the animation. `enable` animates it for them too. Check this setting first when verifying on a machine with reduced motion turned on and the animation "doesn't work".
+
+Lottie interactivity (the scroll, hover, click and cursor triggers) runs on BricksExtras' own built-in code since 1.8, not the separate lottie-interactivity library.
+
 ---
 
 ## Verified pattern: Hover over section to trigger animation

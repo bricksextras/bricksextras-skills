@@ -964,7 +964,7 @@
             "controlType": "border"
         },
         "closeButtonBoxShadow": {
-            "label": "Box Shadow",
+            "label": "Box shadow",
             "css": [
                 {
                     "property": "box-shadow",

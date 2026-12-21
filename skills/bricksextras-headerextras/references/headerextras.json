@@ -8,7 +8,7 @@
         "controlGroup": "xHeaderGroup",
         "groupLabel": "Header Extras",
         "appliesTo": ["page settings (content area)", "header template settings", "content template settings"],
-        "excludedFrom": ["footer template settings", "popup template settings"],
+        "excludedFrom": ["footer template settings", "popup template settings", "preloader (x_preloader) template settings"],
         "sourceFile": "includes/BricksExtrasHeaderExtras.php",
         "sourceMethods": {
             "registration": "extras_header_builder_options()",

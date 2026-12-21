@@ -1388,7 +1388,7 @@
             "controlType": "typography"
         },
         "icon": {
-            "label": "Toggle Icon",
+            "label": "Icon",
             "css": [
                 {
                     "selector": ".x-slide-menu_dropdown-icon > *"
@@ -1450,7 +1450,7 @@
             "controlType": "select"
         },
         "iconBackgroundColor": {
-            "label": "Toggle background",
+            "label": "Background",
             "css": [
                 {
                     "property": "background-color",
@@ -1513,7 +1513,7 @@
             "controlType": "color"
         },
         "iconBorder": {
-            "label": "Toggle border",
+            "label": "Border",
             "css": [
                 {
                     "property": "border",
@@ -1642,7 +1642,7 @@
             "controlType": "border"
         },
         "iconWidth": {
-            "label": "Toggle width",
+            "label": "Width",
             "css": [
                 {
                     "property": "width",
@@ -1664,7 +1664,7 @@
             "controlType": "number"
         },
         "iconHeight": {
-            "label": "Toggle height",
+            "label": "Height",
             "css": [
                 {
                     "property": "height",
@@ -1686,7 +1686,7 @@
             "controlType": "number"
         },
         "iconPadding": {
-            "label": "Toggle padding",
+            "label": "Padding",
             "css": [
                 {
                     "property": "padding",
@@ -1719,7 +1719,7 @@
             "controlType": "spacing"
         },
         "iconMargin": {
-            "label": "Toggle margin",
+            "label": "Margin",
             "css": [
                 {
                     "property": "margin",
@@ -1984,7 +1984,7 @@
             "controlType": "typography"
         },
         "iconBackgroundColorOpened": {
-            "label": "Toggle background (Expanded)",
+            "label": "Background (Expanded)",
             "css": [
                 {
                     "property": "background-color",
@@ -2140,7 +2140,7 @@
             "tab": "content"
         },
         "icons": {
-            "title": "Toggle Icons",
+            "title": "Toggle icons",
             "tab": "content"
         },
         "state": {

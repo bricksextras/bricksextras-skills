@@ -331,13 +331,146 @@
             },
             "controlType": "select"
         },
+        "progressBar": {
+            "label": "Position",
+            "description": "Shows the time left until the notification is dismissed. Not shown when duration is 0.",
+            "placeholder": "None",
+            "options": {
+                "none": "None",
+                "top": "Top",
+                "bottom": "Bottom"
+            },
+            "valueSchema": {
+                "type": "string",
+                "enum": [
+                    "none",
+                    "top",
+                    "bottom"
+                ]
+            },
+            "controlType": "select"
+        },
+        "progressBarHeight": {
+            "label": "Height",
+            "required": [
+                "progressBar",
+                "=",
+                [
+                    "top",
+                    "bottom"
+                ]
+            ],
+            "css": [
+                {
+                    "property": "height",
+                    "selector": ".x-toast-progress"
+                }
+            ],
+            "placeholder": "3px",
+            "valueSchema": {
+                "oneOf": [
+                    {
+                        "type": "string",
+                        "description": "Value with unit (e.g., \"10px\", \"50%\")"
+                    },
+                    {
+                        "type": "number"
+                    }
+                ]
+            },
+            "controlType": "number"
+        },
+        "progressBarColor": {
+            "label": "Color",
+            "required": [
+                "progressBar",
+                "=",
+                [
+                    "top",
+                    "bottom"
+                ]
+            ],
+            "css": [
+                {
+                    "property": "background-color",
+                    "selector": ".x-toast-progress"
+                }
+            ],
+            "valueSchema": {
+                "description": "Color value in various formats",
+                "oneOf": [
+                    {
+                        "type": "object",
+                        "properties": {
+                            "hex": {
+                                "type": "string",
+                                "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+                            }
+                        },
+                        "required": [
+                            "hex"
+                        ]
+                    },
+                    {
+                        "type": "object",
+                        "properties": {
+                            "rgb": {
+                                "type": "string",
+                                "pattern": "^rgba?\\("
+                            }
+                        },
+                        "required": [
+                            "rgb"
+                        ]
+                    },
+                    {
+                        "type": "object",
+                        "properties": {
+                            "hsl": {
+                                "type": "string",
+                                "pattern": "^hsla?\\("
+                            }
+                        },
+                        "required": [
+                            "hsl"
+                        ]
+                    },
+                    {
+                        "type": "object",
+                        "properties": {
+                            "raw": {
+                                "type": "string",
+                                "description": "Raw color value or CSS variable"
+                            }
+                        },
+                        "required": [
+                            "raw"
+                        ]
+                    }
+                ]
+            },
+            "controlType": "color"
+        },
         "closeButton": {
-            "label": "Dismiss Button",
+            "label": "Enable",
             "default": false,
             "valueSchema": {
                 "type": "boolean"
             },
             "controlType": "checkbox"
+        },
+        "closeButtonLabel": {
+            "label": "aria-label",
+            "required": [
+                "closeButton",
+                "!=",
+                ""
+            ],
+            "placeholder": "Close notification",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
         },
         "closeButtonIcon": {
             "label": "Icon",
@@ -369,7 +502,7 @@
             "controlType": "icon"
         },
         "contextIcon": {
-            "label": "Context Icon",
+            "label": "Enable",
             "description": "Show icon on the left side of notification",
             "default": false,
             "valueSchema": {
@@ -1508,7 +1641,7 @@
                     "controlType": "number"
                 },
                 "urlParameter": {
-                    "label": "URL Parameter",
+                    "label": "URL parameter",
                     "required": [
                         "type",
                         "=",
@@ -1700,11 +1833,15 @@
             "tab": "content"
         },
         "icon": {
-            "title": "Dismiss Button",
+            "title": "Dismiss button",
             "tab": "content"
         },
         "contextIcon": {
-            "title": "Context Icon",
+            "title": "Context icon",
+            "tab": "content"
+        },
+        "progressBar": {
+            "title": "Progress Bar",
             "tab": "content"
         }
     },

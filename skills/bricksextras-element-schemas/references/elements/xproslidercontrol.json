@@ -211,24 +211,26 @@
             "controlType": "icon"
         },
         "playAriaLabel": {
-            "label": "aria-label ( Play)",
+            "label": "aria-label (Play)",
             "required": [
                 "controlType",
                 "=",
                 "playPause"
             ],
+            "placeholder": "Play",
             "valueSchema": {
                 "type": "string"
             },
             "controlType": "text"
         },
         "pauseAriaLabel": {
-            "label": "aria-label ( Pause)",
+            "label": "aria-label (Pause)",
             "required": [
                 "controlType",
                 "=",
                 "playPause"
             ],
+            "placeholder": "Pause",
             "valueSchema": {
                 "type": "string"
             },
@@ -1873,6 +1875,23 @@
             },
             "controlType": "text"
         },
+        "progressBarValueText": {
+            "label": "aria-valuetext",
+            "required": [
+                "controlType",
+                "!=",
+                [
+                    "counter",
+                    "playPause",
+                    "navArrow"
+                ]
+            ],
+            "placeholder": "{current} of {total} slides",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
         "progressDirection": {
             "label": "Direction",
             "required": [
@@ -3075,6 +3094,32 @@
                 "type": "boolean"
             },
             "controlType": "checkbox"
+        },
+        "autoplayProgressAriaLabel": {
+            "label": "aria-label",
+            "required": [
+                "autoplayProgressSegmented",
+                "=",
+                true
+            ],
+            "placeholder": "Autoplay progress",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "autoplayProgressValueText": {
+            "label": "aria-valuetext",
+            "required": [
+                "autoplayProgressSegmented",
+                "=",
+                true
+            ],
+            "placeholder": "{current} of {total} positions",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
         },
         "autoplayProgressSegmentGap": {
             "label": "Segment gap",

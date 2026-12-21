@@ -1212,7 +1212,7 @@
         },
         "tabOrientation": {
             "label": "Orientation",
-            "description": "Switch the keyboard navigration to use Up/Down for vertical tabs",
+            "description": "Switch the keyboard navigation to use Up/Down for vertical tabs",
             "placeholder": "Horizontal",
             "options": {
                 "horizontal": "Horizontal",
@@ -1235,7 +1235,7 @@
             "controlType": "separator"
         },
         "animatedTabs": {
-            "label": "Animation (Active tab)",
+            "label": "Animation (Active Tab)",
             "valueSchema": {
                 "type": "boolean"
             },

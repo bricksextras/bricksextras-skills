@@ -19,6 +19,14 @@
             },
             "controlType": "textarea"
         },
+        "ariaLabel": {
+            "label": "aria-label",
+            "placeholder": "QR code",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
         "shape": {
             "label": "Shape",
             "placeholder": "Square",
@@ -248,7 +256,7 @@
             "label": "Type",
             "options": {
                 "square": "Square",
-                "dot": "Dots",
+                "dot": "Dot",
                 "extra-rounded": "Extra Rounded",
                 "rounded": "Rounded",
                 "dots": "Dots",
@@ -337,7 +345,7 @@
             "label": "Type",
             "options": {
                 "square": "Square",
-                "dot": "Dots",
+                "dot": "Dot",
                 "rounded": "Rounded",
                 "dots": "Dots",
                 "classy": "Classy",

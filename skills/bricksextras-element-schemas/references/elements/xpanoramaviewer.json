@@ -142,6 +142,22 @@
             },
             "controlType": "number"
         },
+        "autoRotateReducedMotion": {
+            "label": "Rotate if reduced motion enabled",
+            "placeholder": "Disable",
+            "options": {
+                "enable": "Enable",
+                "disable": "Disable"
+            },
+            "valueSchema": {
+                "type": "string",
+                "enum": [
+                    "enable",
+                    "disable"
+                ]
+            },
+            "controlType": "select"
+        },
         "showZoomCtrl": {
             "label": "Zoom Control",
             "placeholder": "Enable",
@@ -332,6 +348,14 @@
         "ariaBackButton": {
             "label": "Back",
             "placeholder": "Go back to previous scene",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "ariaSceneLoaded": {
+            "label": "Scene change",
+            "placeholder": "New scene loaded",
             "valueSchema": {
                 "type": "string"
             },

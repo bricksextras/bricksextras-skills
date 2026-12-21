@@ -1144,7 +1144,7 @@
             "controlType": "spacing"
         },
         "tooltipStylesSep": {
-            "label": "Tooltip Styles",
+            "label": "Styles",
             "valueSchema": {
                 "type": "string"
             },

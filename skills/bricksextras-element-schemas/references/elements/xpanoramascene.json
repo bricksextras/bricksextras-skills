@@ -152,7 +152,7 @@
                     "controlType": "text"
                 },
                 "hotspotAriaLabel": {
-                    "label": "Aria label",
+                    "label": "aria-label",
                     "valueSchema": {
                         "type": "string"
                     },
@@ -336,7 +336,7 @@
             "controlType": "text"
         },
         "hotspotLink": {
-            "label": "Link URL  (used when type is \"link\")",
+            "label": "Link URL (used when type is link)",
             "required": [
                 "hasLoop",
                 "!=",
@@ -373,7 +373,7 @@
             "controlType": "text"
         },
         "hotspotAriaLabel": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 "hasLoop",
                 "!=",

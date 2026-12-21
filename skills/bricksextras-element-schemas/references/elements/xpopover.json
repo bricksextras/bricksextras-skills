@@ -1428,6 +1428,27 @@
             },
             "controlType": "text"
         },
+        "componentScope": {
+            "label": "Component scope",
+            "required": [
+                "maybeTooltip",
+                "=",
+                true
+            ],
+            "placeholder": "False",
+            "options": {
+                "true": "True",
+                "false": "False"
+            },
+            "valueSchema": {
+                "type": "string",
+                "enum": [
+                    "true",
+                    "false"
+                ]
+            },
+            "controlType": "select"
+        },
         "maybeDynamicContent": {
             "label": "Dynamic tooltip text",
             "required": [

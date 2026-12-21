@@ -56,6 +56,22 @@
             },
             "controlType": "text"
         },
+        "dataTable": {
+            "label": "Data table for screen readers",
+            "placeholder": "Disable",
+            "options": {
+                "enable": "Enable",
+                "disable": "Disable"
+            },
+            "valueSchema": {
+                "type": "string",
+                "enum": [
+                    "enable",
+                    "disable"
+                ]
+            },
+            "controlType": "select"
+        },
         "loop_sep": {
             "valueSchema": {
                 "type": "string"

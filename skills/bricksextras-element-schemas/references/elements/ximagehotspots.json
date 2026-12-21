@@ -83,15 +83,13 @@
                     "title": "Marker",
                     "content": "Popover content here ..",
                     "position_x": "30%",
-                    "position_y": "10%",
-                    "aria_label": "Toggle popover"
+                    "position_y": "10%"
                 },
                 {
                     "title": "Marker",
                     "content": "Popover content here ..",
                     "position_x": "60%",
-                    "position_y": "30%",
-                    "aria_label": "Toggle popover"
+                    "position_y": "30%"
                 }
             ],
             "placeholder": "Markers",
@@ -188,6 +186,7 @@
                 },
                 "aria_label": {
                     "label": "aria-label",
+                    "placeholder": "Toggle popover",
                     "valueSchema": {
                         "type": "string"
                     },

@@ -1,0 +1,141 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "bricksextras://settings/preloader",
+    "type": "object",
+    "title": "Preloader",
+    "description": "Schema for the BricksExtras 'Preloader' template settings group. It appears only in the template settings of a Bricks template whose type is 'x_preloader', and is added through the builder/settings/template/controls_data filter. Not an element: there is no live schema ability for this group. bricks/get-template-settings and bricks/set-template-settings read and write the stored values but return no field metadata, and bricks/list-settings-schema covers Bricks core global settings only. This file is hand-derived from includes/BricksExtrasPreloader.php (add_settings(), render_markup(), get_time(), get_background_color(), is_hidden_for_user(), print_seen_check()) and components/assets/css/preloader.css + components/assets/unminified/preloader.js. Re-derive it from those files if the plugin version changes.",
+    "metadata": {
+        "since": "1.8",
+        "featureOption": "bricksextras_preloader",
+        "templateType": "x_preloader",
+        "templateTypeLabel": "Preloader",
+        "controlGroup": "xPreloader",
+        "groupLabel": "Preloader",
+        "appliesTo": ["template settings of x_preloader templates only"],
+        "sourceFile": "includes/BricksExtrasPreloader.php",
+        "sourceMethods": {
+            "registration": "add_settings()",
+            "templateType": "add_template_type()",
+            "activeTemplateResolver": "set_active_preloader()",
+            "markup": "render_markup()",
+            "css": "generate_css() / enqueue_css()",
+            "firstPageCheck": "print_seen_check()"
+        },
+        "assets": {
+            "css": "components/assets/css/preloader.css (inlined in <head>)",
+            "js": "components/assets/js/preloader.min.js (inlined straight after the markup)"
+        }
+    },
+    "settings": {
+        "xPreloaderShow": {
+            "label": "Show",
+            "controlType": "select",
+            "options": {
+                "every": "Every page",
+                "first": "First page of a visit"
+            },
+            "placeholder": "Every page",
+            "valueSchema": {
+                "type": "string",
+                "enum": ["every", "first"]
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Unset or any value other than the exact string 'first' behaves as 'every'.",
+            "note": "'first' is tracked per browser tab, not per visitor: an inline <head> script sets sessionStorage 'x-preloader-seen' on the first page and adds class 'x-preloader-seen' to <html> on later pages, which hides the preloader with CSS. A new tab, or a new session, shows it again. If sessionStorage is unavailable the preloader shows on every page."
+        },
+        "xPreloaderHideFor": {
+            "label": "Hide for",
+            "controlType": "select",
+            "options": {
+                "admins": "Administrators",
+                "editors": "Users who can edit content",
+                "logged_in": "All logged-in users"
+            },
+            "placeholder": "No one",
+            "valueSchema": {
+                "type": "string",
+                "enum": ["admins", "editors", "logged_in"]
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Unset → shown to everyone. 'admins' = current_user_can('manage_options'), 'editors' = current_user_can('edit_posts'), 'logged_in' = is_user_logged_in(). Checked server-side, so the preloader markup isn't output at all for those users.",
+            "note": "Leave unset when you need to see the preloader while logged in as an admin, e.g. for browser verification."
+        },
+        "xPreloaderMaxTime": {
+            "label": "Max time (ms)",
+            "controlType": "number",
+            "info": "Hidden at this time even if the page is still loading",
+            "min": 0,
+            "placeholder": "3000",
+            "valueSchema": {
+                "type": ["integer", "string"],
+                "minimum": 0
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Empty or non-numeric → 3000. Numeric → absint(). Output as --x-preloader-max on the preloader. A pure-CSS animation fades the preloader out at this time even if JavaScript never runs, and it also sets how long --x-preloader-progress takes to count from 0 to 100. Being a CSS animation delay, it counts from when the preloader is first rendered, not from navigation start (unlike xPreloaderMinTime).",
+            "note": "This is a hard ceiling: if xPreloaderMinTime is larger, the max time still wins."
+        },
+        "xPreloaderMinTime": {
+            "label": "Minimum time (ms)",
+            "controlType": "number",
+            "info": "Stays at least this long, even if the page loads sooner",
+            "min": 0,
+            "placeholder": "0",
+            "valueSchema": {
+                "type": ["integer", "string"],
+                "minimum": 0
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Empty or non-numeric → 0. Counted from the start of navigation (performance.now()), not from the load event: hiding waits for window load, then max(0, minTime - performance.now()). Values above xPreloaderMaxTime have no extra effect because the CSS max-time animation hides it first."
+        },
+        "xPreloaderFade": {
+            "label": "Fade duration (ms)",
+            "controlType": "number",
+            "min": 0,
+            "placeholder": "200",
+            "valueSchema": {
+                "type": ["integer", "string"],
+                "minimum": 0
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Empty or non-numeric → 200. Output as --x-preloader-fade. 0 is valid (instant hide); the script still removes the element if the browser skips animationend."
+        },
+        "xPreloaderBackground": {
+            "label": "Background color",
+            "controlType": "color",
+            "info": "Defaults to the page background",
+            "valueSchema": {
+                "type": "object",
+                "description": "Standard Bricks color object, e.g. {\"hex\": \"#111111\"} or {\"raw\": \"var(--bg-dark)\"}."
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Unset → the script copies the computed <body> background color, else the <html> background color, else #fff. When set, it's converted with Bricks' color helper and only accepted if the result looks like a CSS color: hex, a keyword, or a balanced color function such as rgb()/hsl()/oklch()/color-mix()/light-dark()/var(). Anything else is silently dropped and the fallback applies. Output as --x-preloader-bg. Also used as the builder canvas background on the preloader template."
+        },
+        "xPreloaderZIndex": {
+            "label": "Z-index",
+            "controlType": "number",
+            "placeholder": "10000",
+            "valueSchema": {
+                "type": ["integer", "string"]
+            },
+            "default": null,
+            "runtimeDefaultBehavior": "Empty or non-numeric → 10000 (the CSS fallback). Numeric → (int) value, output as --x-preloader-z."
+        },
+        "xPreloaderApply": {
+            "label": "Apply",
+            "controlType": "apply",
+            "note": "Not a real setting: a builder button that saves and reloads the canvas so the background color is shown. No value is ever read. Never write this key."
+        }
+    },
+    "notes": {
+        "templateConditions": "Which preloader shows on a page is picked with Bricks' own template-condition scoring (\\Bricks\\Database::find_template_id) across all published x_preloader templates, so normal templateConditions apply, including exclusions and the most specific match winning. A preloader template with no conditions shows nowhere. Draft and private preloader templates are ignored on the front end. hookName conditions are rejected by bricks/set-template-conditions (section templates only).",
+        "preview": "Viewing the preloader template's own front-end URL shows it as a preview: class x-preloader--preview, no hiding script, stays on screen, and progress counts up once to 100. Every other bricks_template URL shows no preloader.",
+        "neverShown": "Not shown on back/forward navigation (including bfcache restores), when prefers-reduced-motion: reduce matches, when printing, in the builder, in the customizer preview, or for users matched by xPreloaderHideFor.",
+        "markup": "Output first thing in <body> on wp_body_open (priority 1): <div class=\"x-preloader\" aria-hidden=\"true\" style=\"--x-preloader-max:…ms;--x-preloader-fade:…ms;--x-preloader-min:…[;--x-preloader-bg:…][;--x-preloader-z:…]\"><div class=\"x-preloader__content\" inert>…template elements…</div></div>. .x-preloader is position:fixed; inset:0, a flex column centred on both axes ('safe center', so tall content starts at the top). .x-preloader__content is display:contents, so the template's top-level elements are laid out directly by .x-preloader's flex. While hiding it gets .x-preloader--hiding, then it's removed from the DOM.",
+        "progressVariable": "--x-preloader-progress is a registered @property <integer> that inherits and animates from 0 to 100 linearly over xPreloaderMaxTime, then jumps to 100 when hiding starts. It is time-based, not real load progress. Use it in the template's element CSS, e.g. a bar: width: calc(var(--x-preloader-progress) * 1%); a counter: counter-reset: x-pct var(--x-preloader-progress); then content: counter(x-pct) \"%\" on ::after.",
+        "css": "Only the template's element CSS (element styles, element custom CSS, global classes used by its elements) is generated and inlined in <head>, along with webfonts and icon fonts used by those elements. Template-level page CSS is not part of that output, so put preloader styles on its elements or global classes.",
+        "lazyLoad": "disableLazyLoad is forced on every preloader element at render, so images and background images load straight away instead of waiting for Bricks' lazy-load script.",
+        "assetsForElements": "The active preloader's elements count as on-page elements for BricksExtras' asset loading, so BricksExtras elements used inside it (e.g. xlottie) get their scripts and styles.",
+        "inert": "The content wrapper is inert and the root is aria-hidden, so nothing inside can be clicked, focused, or read by screen readers. Don't put links, buttons, forms, or essential text in a preloader.",
+        "exclusions": "x_preloader templates are always left out of the template list Bricks picks page content from (even with the feature off), and the Header Extras settings group is not shown on them."
+    }
+}

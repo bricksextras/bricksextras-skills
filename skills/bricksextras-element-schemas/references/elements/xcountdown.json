@@ -28,13 +28,13 @@
             "controlType": "select"
         },
         "date": {
-            "label": "Date & time (End)",
+            "label": "Date and time (End)",
             "required": [
                 "mode",
                 "=",
                 "fixed"
             ],
-            "default": "2026-11-02 22:08:59",
+            "default": "2026-12-21 14:31:26",
             "valueSchema": {
                 "type": "string"
             },
@@ -1012,7 +1012,6 @@
                 "=",
                 "redirect"
             ],
-            "placeholder": "Redirect to..",
             "valueSchema": {
                 "type": "object",
                 "description": "Link settings",

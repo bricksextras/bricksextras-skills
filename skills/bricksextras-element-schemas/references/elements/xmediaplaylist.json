@@ -249,7 +249,7 @@
             "controlType": "text"
         },
         "srcMediaType": {
-            "label": "Mime type (Optional )",
+            "label": "Mime type (Optional)",
             "required": [
                 [
                     "sourceType",
@@ -1826,7 +1826,7 @@
             "controlType": "separator"
         },
         "skipBunnyCaptions": {
-            "label": "Don't fetch Bunny Stream captions",
+            "label": "Do not fetch Bunny Stream captions",
             "required": [
                 [
                     "provider",
@@ -1918,7 +1918,7 @@
                     "controlType": "text"
                 },
                 "title": {
-                    "label": "Name (optional)",
+                    "label": "Name (Optional)",
                     "valueSchema": {
                         "type": "string"
                     },

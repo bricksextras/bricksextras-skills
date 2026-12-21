@@ -1481,7 +1481,7 @@
             "controlType": "number"
         },
         "reduce_motion": {
-            "label": "If 'Reduce motion' enabled",
+            "label": "If reduce motion enabled",
             "placeholder": "Animation",
             "options": {
                 "fade": "Fade",

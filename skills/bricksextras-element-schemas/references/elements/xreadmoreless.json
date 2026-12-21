@@ -119,7 +119,7 @@
             "controlType": "text"
         },
         "ariaLabels": {
-            "label": "Aria-label",
+            "label": "aria-label",
             "valueSchema": {
                 "type": "string"
             },

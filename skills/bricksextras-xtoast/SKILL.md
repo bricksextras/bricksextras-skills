@@ -35,6 +35,8 @@ Same reshow-tracking concept as `xproalert` (`page_load`/`never`/`after` + `show
 - **`duration`** (ms, default `5000`) — set to `0` to disable auto-dismiss entirely (rendered to Sonner as `Infinity`).
 - **`dismissible`** (select `enable`/`disable`, default enabled) — whether the toast can be swiped away by the visitor; unrelated to whether the close button shows.
 - **`closeButton`** (checkbox) — adds a visible close button. Independent of `dismissible`: a toast can be swipe-dismissible without a visible button, or have a button without being swipeable.
+- **`closeButtonLabel`** (text, 1.8+, placeholder `Close notification`) — the close button's `aria-label`. Only applies when `closeButton` is on.
+- **`progressBar`** (select `none`/`top`/`bottom`, 1.8+, default `none`) — a bar showing the time left before the toast auto-dismisses. It pauses while the toast is hovered or focused. It's not shown when `duration` is `0`, since there's no countdown. Style it with `progressBarHeight` (default `3px`) and `progressBarColor` (Bricks color object); both only apply when `progressBar` is `top` or `bottom`.
 - **`contextIcon`** (checkbox) — adds an icon on the notification's left side.
 - **`closeButtonIcon`/`contextIconIcon`** — like `xfavorite`'s icons, both have real inline-SVG fallbacks in `render()` if left unset, so (unlike most BricksExtras icon controls) omitting them is safe rather than resulting in nothing rendering.
 

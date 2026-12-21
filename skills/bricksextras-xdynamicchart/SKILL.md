@@ -178,6 +178,10 @@ That's the entire structure. Chart.js draws everything — bars, lines, slices, 
 
 **Global Bricks color variables (`var(--primary)`, a color palette swatch, etc.) still work correctly in this element's color controls, despite the canvas being unable to read CSS custom properties natively.** The plugin's own JS detects when a color setting resolves to a `var(--...)` string and reads the actual computed value via `getComputedStyle(document.documentElement).getPropertyValue(...)` before handing it to Chart.js — confirmed live: a bar colored `var(--primary)` and another colored `var(--secondary)` both rendered in their real palette colors, not literal `var()` strings or Chart.js's black default. This means using the site's actual color palette for chart colors (rather than hardcoded hex) works as expected and stays in sync if the palette changes later.
 
+## Screen-reader data table (`dataTable`, 1.8+)
+
+`dataTable: "enable"` (default `"disable"`) also outputs a `<table class="x-dynamic-chart_table">` that the chart script fills with the chart's data, so screen-reader users get the actual values rather than just a canvas. It isn't meant as a visible table: it starts with `style="display: none"` in the server markup.
+
 ## Never do
 
 - Don't use `{query_array:raw @key:'...'}` for the flat-array fields — this element expects `{query_array @key:'...'}` without `:raw`. The `:raw` variant fails silently (renders as literal text, no error).

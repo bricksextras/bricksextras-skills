@@ -559,7 +559,7 @@
             "controlType": "select"
         },
         "reduce_motion": {
-            "label": "If 'Reduce motion' enabled",
+            "label": "If reduce motion enabled",
             "placeholder": "Slide",
             "options": {
                 "fade": "Fade",

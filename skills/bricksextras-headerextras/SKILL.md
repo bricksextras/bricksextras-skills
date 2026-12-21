@@ -9,7 +9,7 @@ description: "Use when enabling or debugging sticky or overlay header behavior f
 
 Not an element — a **control group the plugin injects into page settings and template settings**, via the `builder/settings/page/controls_data` and `builder/settings/template/controls_data` filters. It's how sticky and overlay header behavior get switched on for a site; individual header-row-level elements (`xheaderrow`, `xnotificationbar`) then react to that state through shared data attributes, each with their own per-element visibility/style settings.
 
-**Where it appears:** page settings (for the page's `content` area) and header-template settings. Explicitly excluded from footer and popup template settings.
+**Where it appears:** page settings (for the page's `content` area) and header-template settings. Explicitly excluded from footer, popup and (1.8+) preloader template settings.
 
 **Before writing any of these settings, read `references/headerextras.json` in this skill directory now** — the same discipline as reading an element's schema JSON before configuring it. Unlike elements, there is no live ability that can substitute for this: `bricks/get-page-settings` / `bricks/get-template-settings` (and their `set-` counterparts) only read/write the stored values as an opaque object, with no field list, types, or defaults returned; `bricks/list-settings-schema` doesn't cover this group either — it only lists Bricks core's own global settings (Settings > general/performance/WooCommerce/etc.), not settings groups plugins inject into page/template settings via a filter, like this one. So `references/headerextras.json` — hand-derived from the plugin's own header-extras registration code — is the only schema source for this settings group, live or bundled, and there's no fallback ability to check it against if the plugin version drifts. If BricksExtras is updated past `1.7.3`, treat this file as possibly stale and re-derive it from that registration code directly rather than trusting it blindly.
 
@@ -29,7 +29,7 @@ Not an element — a **control group the plugin injects into page settings and t
 | `xStickyHeaderHideEffect` | `fade` or `slideUp`, only relevant when `xStickyHeaderHide` is on |
 | `xStickyHeaderHideDistance` / `xStickyHeaderHideTollerance` | Scroll distance and tolerance (px) for the hide-after-further-scrolling behavior |
 
-`xStickyHeaderHide` is easy to mistake for a duplicate of `xStickyHeaderScroll` — it isn't. `xStickyHeaderScroll` makes the header stick in place at all; `xStickyHeaderHide` is a layered-on behavior that then hides that already-stuck header once the visitor scrolls past a second, further distance (e.g. a nav that sticks immediately, then disappears entirely if they keep scrolling down, reappearing on scroll-up — this uses the bundled Headroom.js library).
+`xStickyHeaderHide` is easy to mistake for a duplicate of `xStickyHeaderScroll` — it isn't. `xStickyHeaderScroll` makes the header stick in place at all; `xStickyHeaderHide` is a layered-on behavior that then hides that already-stuck header once the visitor scrolls past a second, further distance (e.g. a nav that sticks immediately, then disappears entirely if they keep scrolling down, reappearing on scroll-up). Up to 1.7.x this used the bundled Headroom.js library; since 1.8 it runs on BricksExtras' own built-in code, so don't look for Headroom classes or its script when debugging.
 
 ### `xStickyHeaderScroll: true` alone does nothing — `xStickyHeaderAbove` is a required companion setting, not an optional refinement
 

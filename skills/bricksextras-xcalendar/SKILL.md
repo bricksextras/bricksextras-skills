@@ -152,6 +152,16 @@ One dynamic tag, comma- or newline-separated lines, each line: `DATE START_TIME 
 
 ---
 
+## List view: secondary date label (`listDayAlt`, 1.8+)
+
+In list views, each day heading has a main date label and a secondary one on the other side. `listDayAlt` controls the secondary label:
+
+- `"hide"` always removes it;
+- `"show"` always keeps it;
+- unset keeps it, unless any of the custom list-day format settings (`listDayWeekday`/`listDayMonth`/`listDayDay`) is set, in which case it's hidden.
+
+It only affects list views.
+
 ## Click action and popup
 
 - `eventClickAction`: `"url"` (default), `"popup"`, or `"none"`.

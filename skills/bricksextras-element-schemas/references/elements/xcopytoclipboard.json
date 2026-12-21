@@ -1728,6 +1728,15 @@
         },
         "ariaLabel": {
             "label": "aria-label",
+            "placeholder": "Copy to clipboard",
+            "valueSchema": {
+                "type": "string"
+            },
+            "controlType": "text"
+        },
+        "copiedAriaLabel": {
+            "label": "aria-label (Copied)",
+            "placeholder": "Copied",
             "valueSchema": {
                 "type": "string"
             },

@@ -27,14 +27,8 @@
             ],
             "default": "1",
             "placeholder": "Select form",
-            "options": {
-                "noforms": "No fluent forms"
-            },
             "valueSchema": {
-                "type": "string",
-                "enum": [
-                    "noforms"
-                ]
+                "type": "string"
             },
             "controlType": "select"
         },
@@ -3492,7 +3486,7 @@
             "controlType": "typography"
         },
         "gdprLinkTypography": {
-            "label": "Typography ( Links)",
+            "label": "Typography (Links)",
             "css": [
                 {
                     "property": "font",

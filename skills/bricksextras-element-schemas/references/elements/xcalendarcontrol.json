@@ -265,7 +265,7 @@
             "controlType": "text"
         },
         "ariaLabelPrev": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -312,7 +312,7 @@
             "controlType": "text"
         },
         "ariaLabelNext": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -360,7 +360,7 @@
             "controlType": "text"
         },
         "ariaLabelToday": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -404,7 +404,7 @@
             "controlType": "text"
         },
         "ariaLabelPrevYear": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -451,7 +451,7 @@
             "controlType": "text"
         },
         "ariaLabelNextYear": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -499,7 +499,7 @@
             "controlType": "text"
         },
         "ariaLabelPrevEvent": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -544,7 +544,7 @@
             "controlType": "text"
         },
         "ariaLabelNextEvent": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -587,7 +587,7 @@
             "controlType": "text"
         },
         "ariaLabelDayGridYear": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -636,7 +636,7 @@
             "controlType": "text"
         },
         "ariaLabelDayGridMonth": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -685,7 +685,7 @@
             "controlType": "text"
         },
         "ariaLabelDayGridWeek": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -731,7 +731,7 @@
             "controlType": "text"
         },
         "ariaLabelDayGridDay": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -777,7 +777,7 @@
             "controlType": "text"
         },
         "ariaLabelTimeGridWeek": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -823,7 +823,7 @@
             "controlType": "text"
         },
         "ariaLabelTimeGridDay": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -869,7 +869,7 @@
             "controlType": "text"
         },
         "ariaLabelListDay": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -915,7 +915,7 @@
             "controlType": "text"
         },
         "ariaLabelListWeek": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -961,7 +961,7 @@
             "controlType": "text"
         },
         "ariaLabelListMonth": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -1007,7 +1007,7 @@
             "controlType": "text"
         },
         "ariaLabelListYear": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
@@ -1053,7 +1053,7 @@
             "controlType": "text"
         },
         "ariaLabelMultiMonthYear": {
-            "label": "Aria label",
+            "label": "aria-label",
             "required": [
                 [
                     "controlType",
